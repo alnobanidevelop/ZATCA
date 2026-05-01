@@ -1,0 +1,63 @@
+Note: Unnecessary use of -X or --request, POST is already inferred.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host gw-fatoora.zatca.gov.sa:443 was resolved.
+* IPv6: (none)
+* IPv4: 185.117.128.50, 185.117.129.50
+*   Trying 185.117.128.50:443...
+* Connected to gw-fatoora.zatca.gov.sa (185.117.128.50) port 443
+* ALPN: curl offers h2,http/1.1
+* (304) (OUT), TLS handshake, Client hello (1):
+} [328 bytes data]
+*  CAfile: /etc/ssl/cert.pem
+*  CApath: none
+* (304) (IN), TLS handshake, Server hello (2):
+{ [91 bytes data]
+* TLSv1.2 (IN), TLS handshake, Certificate (11):
+{ [3891 bytes data]
+* TLSv1.2 (IN), TLS handshake, Server key exchange (12):
+{ [589 bytes data]
+* TLSv1.2 (IN), TLS handshake, Server finished (14):
+{ [4 bytes data]
+* TLSv1.2 (OUT), TLS handshake, Client key exchange (16):
+} [70 bytes data]
+* TLSv1.2 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS handshake, Finished (20):
+} [16 bytes data]
+* TLSv1.2 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.2 (IN), TLS handshake, Finished (20):
+{ [16 bytes data]
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES128-GCM-SHA256 / [blank] / UNDEF
+* ALPN: server did not agree on a protocol. Uses default.
+* Server certificate:
+*  subject: C=SA; ST=Riyadh Province; L=Riyadh; O=Zakat, Tax and Customs Authority; CN=*.zatca.gov.sa
+*  start date: May  1 10:21:02 2025 GMT
+*  expire date: Jun  2 10:21:01 2026 GMT
+*  subjectAltName: host "gw-fatoora.zatca.gov.sa" matched cert's "*.zatca.gov.sa"
+*  issuer: C=BE; O=GlobalSign nv-sa; CN=GlobalSign RSA OV SSL CA 2018
+*  SSL certificate verify ok.
+* using HTTP/1.x
+> POST /api/v2/compliance HTTP/1.1
+> Host: gw-fatoora.zatca.gov.sa
+> User-Agent: curl/8.7.1
+> Accept: */*
+> Accept-Version: V2
+> Accept-Language: en
+> OTP: 304208
+> Content-Type: application/json
+> Content-Length: 691
+> 
+} [691 bytes data]
+* upload completely sent off: 691 bytes
+< HTTP/1.1 404 Not Found
+< Connection: Keep-Alive
+< Date: Fri, 01 May 2026 10:54:18 GMT
+< Content-Type: application/json
+< Set-Cookie: TS01689bcc=0132a679c015a9d27154672abf2175a1b75b6733a7e55e71654d88ea67aed2c2e6def94137ca8a5cfc1a9d5b840247cd93ce97694a; Path=/; Domain=.gw-fatoora.zatca.gov.sa
+< Transfer-Encoding: chunked
+< 
+{ [117 bytes data]
+100   802    0   111  100   691    252   1569 --:--:-- --:--:-- --:--:--  1822
+* Connection #0 to host gw-fatoora.zatca.gov.sa left intact
